@@ -1,0 +1,29 @@
+{
+  "selected_model": "Logistic Regression",
+  "selection_basis": "Highest mean 5-fold CV accuracy on training data",
+  "feature_names_in_order": [
+    "alcohol",
+    "malic_acid",
+    "ash",
+    "alcalinity_of_ash",
+    "magnesium",
+    "total_phenols",
+    "flavanoids",
+    "nonflavanoid_phenols",
+    "proanthocyanins",
+    "color_intensity",
+    "hue",
+    "od280/od315_of_diluted_wines",
+    "proline"
+  ],
+  "class_ids": [
+    0,
+    1,
+    2
+  ],
+  "class_names": [
+    "class_0",
+    "class_1",
+    "class_2"
+  ]
+}
